@@ -1,0 +1,61 @@
+                 <<<<<Authentication>>>>>>>
+ Process for Sign up
+ 1.  input details {
+    file - auth.controller.js
+ }
+
+ 2.  Hash the Password using Bcrypt js {
+    checking the user is exist or not 
+    npm i bcryptjs - for convert normal Password into hash Password
+    file - auth.controller.js
+  }
+
+3.  Create User {
+    file - auth.controller.js
+}
+
+4.  Generate token using JWT {
+   npm i jsonwebtoken
+   file - token.js       
+}
+
+5. Parse the token in Cookies {
+     file - auth.controller.js
+   To parse the token into Cookies  we need package
+   npm i cookie-parser - it work as middleware
+}
+
+<<<<<<<<<<<<<<<<<<<<<<<<<<<   Process for LOGIN   >>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+1. Input details
+2. Compare Password using bcrypt method - Compare
+3. Generate Token using JWT
+4. Parse token into Cookies
+5. User login successfully
+
+<<<<<<<<<<<<<<<<<<<<<<<    Log Out    >>>>>>>>>>>>>>>>>>>>>>>>
+
+1. Clear the cookie using "clearCookie("Cookie name")"
+2. successfully logout
+
+<<<<<<<<<<<<<<<<<<<<  Upload Image   >>>>>>>>>>>>>>>>>>
+1.  Cloudinary package for Image Upload (Generated all the keys)
+2.  Uses upload method from cloudinary
+3. Uses unlinkSync method from FS module
+4. npm i multer{
+   i.  It is a middleware
+   ii. It store the Image in disk storage which come from the frontend
+  iii. Create a disk storage
+  iv. express can't be Process file data directly so multer is 
+}
+
+<<<<<<<<<<<<<<<  For Delete The image from our Local server  >>>>>>>>>>>>
+1.  import fs module from 'fs'  which was built in method in node js
+For delete the image we use "unlinkSync" = It just unlink or delete the filepath.
+
+
+<<<<<<<<<<<<    Check Auth.js   >>>>>>>>>>>>>>>>>
+1. First we take token from the cookie
+2. Then we verify the token by using JWT(kis user ka token he)
+3. After verify it return a id, we store the id req.userId
+<<<<<<<<<<<<<<  Get User From data base which is already Login  >>>>>>>>>>>>>>>
